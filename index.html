@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Durga Puja Gift Bazaar</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <nav class="amazon-navbar">
+      <div class="logo">Durga Puja Gift Bazaar</div>
+      <div class="location"><span>Deliver All over India</span></div>
+      <div class="search-box">
+        <input type="text" id="searchBar" placeholder="Search Gifts..." oninput="searchProducts()" />
+      </div>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="contact.html">Contact</a>
+        <a href="#">Account & Lists</a>
+        <a href="#">Orders</a>
+        <a href="#">Address</a>
+        <a href="#">Return</a>
+      </div>
+      <div class="cart" onclick="scrollToCart()">
+        🛒 Add to Cart (<span id="cartCount">0</span>)
+      </div>
+    </nav>
+    <div class="sub-navbar">
+      <a href="#">For you</a>
+      <a href="#">Fashion</a>
+      <a href="#">Mobile</a>
+      <a href="#">Electronics</a>
+      <a href="#">Grocery</a>
+      <a href="#">Accessories</a>
+      <a href="#">Toys</a>
+    </div>
+  </header>
+
+  <main>
+    <h2>Our Festive Collection</h2>
+    <div class="card-container" id="productList"></div>
+
+    <div class="cart-summary" id="cartSummary" style="display: none;">
+      <h3>🛒 Your Cart</h3>
+      <ul id="cartItems"></ul>
+      <p><strong>Total: ₹<span id="totalPrice">0</span></strong></p>
+      <button onclick="placeOrder()">Place Order</button>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 Durga Puja Gift Bazaar | Global Group of Institution</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
